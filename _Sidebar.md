@@ -9,4 +9,4 @@
 5. [Conference Schedule](https://github.com/code4lib/2018.code4lib.org/wiki/Conference-Schedule)
 6. [CSS](https://github.com/code4lib/2018.code4lib.org/wiki/CSS)
 7. [Clean Slate](https://github.com/code4lib/2018.code4lib.org/wiki/Clean-Slate)
-8 . [Wiki copying](https://github.com/code4lib/2018.code4lib.org/wiki/Copying-wiki-from-last-year)
+8. [Wiki copying](https://github.com/code4lib/2018.code4lib.org/wiki/Copying-wiki-from-last-year)
