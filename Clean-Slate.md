@@ -28,3 +28,7 @@ git push
 ```
 
 Note that a lot of the internal links within the wiki (e.g. in the _Sidebar.md menu) will still reference the last year's URL and so will need to be updated. A search-and-replace of the old year for the new should do it.
+
+## Create a new Analytics property
+
+## Creating a new theme
