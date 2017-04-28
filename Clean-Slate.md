@@ -19,6 +19,16 @@ __work in progress__
   4. Update their image-src
   5. Make sure they have a post entry in the /_posts/keynotes dir
 
+Example Frontmatter for the past-keynote posts:
+```
+layout: presentation
+title: 'CODE FOR LIBERATION'
+speaker: kate-krauss
+past: 1
+slides: http://2016.code4lib.org/slides/Kate_Krauss_Code4Lib_Keynote.pptx
+categories: past-keynote
+```
+
 ### Remove
 - day*_menu.yml
 - dinner.yml
