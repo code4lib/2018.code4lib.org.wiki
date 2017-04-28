@@ -1,18 +1,50 @@
 __work in progress__
 
-To create a "clean slate" conference site:
+# Creating a Clean Slate
+1. clone last year's GitHub repo
+2. delete the ".git" folder
 
-- clone last year's GitHub repo
-- delete the ".git" folder
-- delete unneeded media files
-  + these often live in assets/img, for instance past year's speakers images
-  + _do not_ delete the past-keynotes images, "nopics", "badges", or "clockface" directories
-- reset all the toggles in _data/conf.yml to `false`
-- ...what else?
+## Clean _data directory
+### Keep
+- _examples_ dir, contains the templates for future files
 
-## How to copy a GitHub wiki from one repository to another:
+### Edit
+- _conf.yml_, the sites configuration file
+  1. Remove all of the old urls and links
+  2. turn all toggles to false
+- _past-keynotes.yml_
+  1. Copy the keynote speaker information from the speakers.yml file into this file
+  2. Add their year
+  3. Move their images from /assets/img/speakers to /assets/img/past-keynotes/
+  4. Update their image-src
+  5. Make sure they have a post entry in the /_posts/keynotes dir
 
-Each year, we should preserve workflow documentation by copying last year's wiki.
+### Remove
+- day*_menu.yml
+- dinner.yml
+- duty_officers*.yml
+- locations.yml
+- *-proposals.yml files
+- scheduke
+- speakers.yml
+- sponsors.yml
+
+## Delete unneeded media files
+- these often live in assets/img, for instance past year's speakers images
+- _do not_ delete the past-keynotes images, "nopics", "badges", "clockface" or "persistent" directories
+
+## Remove all the presentations and workshops
+- Just remove all the html files from _posts
+- _do not_ remove the "keynotes" dir
+
+## Comment out or delete content from html file
+Excluding "assets" and any "_*" dirs,work through all of the other directories and files. Either comment out or remove any information that is no longer valid.
+
+## Create a new Google Analytics property & add new web committee members
+
+## Commit to the new conf site's repo
+
+## Migrate last year's GitHub wiki from one repository to another
 
 ```sh
 # clone the 2 wikis
@@ -29,6 +61,3 @@ git push
 
 Note that a lot of the internal links within the wiki (e.g. in the _Sidebar.md menu) will still reference the last year's URL and so will need to be updated. A search-and-replace of the old year for the new should do it.
 
-## Create a new Analytics property
-
-## Creating a new theme
