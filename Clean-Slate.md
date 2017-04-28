@@ -44,7 +44,7 @@ categories: past-keynote
 
 ## Remove all the presentations and workshops
 - Just remove all the html files from _posts
-- _do not_ remove the "keynotes" dir
+- _do not_ remove the _keynotes_ or _examples_ dir
 
 ## Comment out or delete content from html file
 Excluding "assets" and any "_*" dirs,work through all of the other directories and files. Either comment out or remove any information that is no longer valid.
