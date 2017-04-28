@@ -24,7 +24,6 @@ Example Frontmatter for the past-keynote posts:
 layout: presentation
 title: 'CODE FOR LIBERATION'
 speaker: kate-krauss
-past: 1
 slides: http://2016.code4lib.org/slides/Kate_Krauss_Code4Lib_Keynote.pptx
 categories: past-keynote
 ```
