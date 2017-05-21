@@ -55,6 +55,9 @@ Excluding "assets" and any "_*" dirs,work through all of the other directories a
 - create a new property named "YYYY Conference" with the URL format of yyyy.code4lib.org
 - update the tracking code in "_includes/analytics.html" with the new property's ID (e.g. the `ga('create', 'UA-12345678-9', 'auto');` line)
 - add any new members of the website group to the analytics account under the **User Management** section
+  + they need to have Google-related emails :(
+  + give everyone read & analyze, edit, collaborate permissions
+  + adding user's to the web _property_ rather than the root of the group might make the most sense
 
 ## Commit to the new conf site's repo
 
