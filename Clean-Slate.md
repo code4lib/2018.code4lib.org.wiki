@@ -51,6 +51,11 @@ Excluding "assets" and any "_*" dirs,work through all of the other directories a
 
 ## Create a new Google Analytics property & add new web committee members
 
+- ensure you're a member of the **Code4Lib Website Working Group** in Google Analytics
+- create a new property named "YYYY Conference" with the URL format of yyyy.code4lib.org
+- update the tracking code in "_includes/analytics.html" with the new property's ID (e.g. the `ga('create', 'UA-12345678-9', 'auto');` line)
+- add any new members of the website group to the analytics account under the **User Management** section
+
 ## Commit to the new conf site's repo
 
 ## Migrate last year's GitHub wiki from one repository to another
