@@ -7,3 +7,10 @@ Speaker images will be provided by the conference and workshop committees, they 
 - Export as a _Progressive JPEG_ (e.g. from Pixlr or other image editor)
 - Add the optimized image to the GitHub repo under the assets/img/speakers folder
 - These images will be referenced in the speakers_final.yml data; if we do not have an image for someone, use a assets/img/nopic image at random (nopic1.jpg through nopic11.jpg)
+
+
+## Speaker data
+
+TBD...
+
+Provided to us by committees, edited into YAML?
