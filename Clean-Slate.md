@@ -4,7 +4,8 @@ __work in progress__
 1. clone last year's GitHub repo
 2. delete the ".git" folder
 
-## Clean _data directory
+## 3. Clean _data directory
+
 ### Keep
 - _examples_ dir, contains the templates for future files
 
@@ -17,16 +18,6 @@ __work in progress__
   2. Add their year
   3. Move their images from /assets/img/speakers to /assets/img/past-keynotes/
   4. Update their image-src
-  5. Make sure they have a post entry in the /_posts/keynotes dir
-
-Example Frontmatter for the past-keynote posts:
-```
-layout: presentation
-title: 'CODE FOR LIBERATION'
-speaker: kate-krauss
-slides: http://2016.code4lib.org/slides/Kate_Krauss_Code4Lib_Keynote.pptx
-categories: past-keynote
-```
 
 ### Remove
 - day*_menu.yml
@@ -38,18 +29,27 @@ categories: past-keynote
 - speakers.yml
 - sponsors.yml
 
-## Delete unneeded media files
+## 4. Delete unneeded media files
 - these often live in assets/img, for instance past year's speakers images
 - _do not_ delete the past-keynotes images, "nopics", "badges", "clockface" or "persistent" directories
 
-## Remove all the presentations and workshops
-- Just remove all the html files from _posts
-- _do not_ remove the _keynotes_ or _examples_ dir
+## 5. Remove all the presentations and workshops
+- Move the keynote speaker posts into the `/_posts/keynotes/` dir, and edit their frontmatter
+Example Frontmatter for the past-keynote posts:
+```
+layout: presentation
+title: 'CODE FOR LIBERATION'
+speaker: kate-krauss
+slides: http://2016.code4lib.org/slides/Kate_Krauss_Code4Lib_Keynote.pptx
+categories: past-keynote
+```
+- Remove all the html files from _posts
+- _do not_ remove the _keynotes_ or _examples_ dir or their contents
 
-## Comment out or delete content from html file
-Excluding "assets" and any "_*" dirs,work through all of the other directories and files. Either comment out or remove any information that is no longer valid.
+## 6. Comment out or delete content from html file
+Excluding "assets" and any "_*" dirs, work through all of the other directories and files. Either comment out or remove any information that is no longer valid.
 
-## Create a new Google Analytics property & add new web committee members
+## 7. Create a new Google Analytics property & add new web committee members
 
 - ensure you're a member of the **Code4Lib Website Working Group** in Google Analytics
 - create a new property named "YYYY Conference" with the URL format of yyyy.code4lib.org
@@ -59,10 +59,16 @@ Excluding "assets" and any "_*" dirs,work through all of the other directories a
   + give everyone read & analyze, edit, collaborate permissions
   + adding user's to the web _property_ rather than the root of the group might make the most sense
 
-## Commit to the new conf site's repo
+## 8. Commit to the new conf site's repo
+- Once all the cleaning is complete, make a new repo within the code4lib organization `YYYY.code4lib.org`
+- Within the root dir:
+  - `git init`
+  - `git remote add origin $NEW_REPO_SRC`
+  - `git add .`
+  - `git commit -m "init"`
+  - `git push origin master`
 
-## Migrate last year's GitHub wiki from one repository to another
-
+## 9. Migrate last year's GitHub wiki from one repository to another
 ```sh
 # clone the 2 wikis
 git clone https://github.com/2017.code4lib.org.wiki.git
@@ -75,6 +81,7 @@ git add .
 git commit -m 'copy wiki from last year'
 git push
 ```
-
 Note that a lot of the internal links within the wiki (e.g. in the _Sidebar.md menu) will still reference the last year's URL and so will need to be updated. A search-and-replace of the old year for the new should do it.
 
+## 10. Setup the CNAME
+TBD...
