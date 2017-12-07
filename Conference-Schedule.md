@@ -18,12 +18,15 @@ You need to convert the schedule provided by the LPC into a yaml structure. Firs
 |end|timestamp|UTC, The end time of the event|
 
 __day1, day2, day3__
+
 If an event occurs at the same time on multiple days, you may mark it with multiple day* attributes
 
 __timestamps__
+
 Please review the Timezone & Timestamps wiki page to avoid common pitfalls when creating timestamps
 
 __Groups__
+
 Groups allow you to chunk multiple talks together in a large block. It requires that your event have a `groupId` attribute __AND__ your post have a `groupId` attribute in its frontmatter.
 
 
