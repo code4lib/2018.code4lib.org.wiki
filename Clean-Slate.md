@@ -34,8 +34,7 @@ __work in progress__
 - _do not_ delete the past-keynotes images, "nopics", "badges", "clockface" or "persistent" directories
 
 ## 5. Remove all the presentations and workshops
-- Move the keynote speaker posts into the `/_posts/keynotes/` dir, and edit their frontmatter
-Example Frontmatter for the past-keynote posts:
+- Keynote speaker posts should be in the `/_posts/keynotes/` dir, edit their frontmatter to follow this format:
 ```
 layout: presentation
 title: 'CODE FOR LIBERATION'
@@ -43,6 +42,7 @@ speaker: kate-krauss
 slides: http://2016.code4lib.org/slides/Kate_Krauss_Code4Lib_Keynote.pptx
 categories: past-keynote
 ```
+- Note that "speakers" plural property is changed to "speaker"
 - Remove all the html files from _posts
 - _do not_ remove the _keynotes_ or _examples_ dir or their contents
 
