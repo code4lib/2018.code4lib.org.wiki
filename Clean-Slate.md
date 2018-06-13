@@ -71,8 +71,8 @@ Excluding "assets" and any "_*" dirs, work through all of the other directories 
 ## 9. Migrate last year's GitHub wiki from one repository to another
 ```sh
 # clone the 2 wikis
-git clone https://github.com/2017.code4lib.org.wiki.git
-git clone https://github.com/2018.code4lib.org.wiki.git
+git clone https://github.com/code4lib/2017.code4lib.org.wiki.git
+git clone https://github.com/code4lib/2018.code4lib.org.wiki.git
 # copy last year into this year, overwriting whatever exists
 cp 2017.code4lib.org.wiki/* 2018.code4lib.org.wiki
 # add changes & push to github
